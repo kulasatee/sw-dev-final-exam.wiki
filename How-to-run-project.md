@@ -1,4 +1,3 @@
-# การรัน Project ทั้งหมด
 ## Frontend
 ```
 npm install
