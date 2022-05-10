@@ -26,6 +26,7 @@ Project Management Tool ที่ใช้สำหรับการวาง�
 ## การทดสอบในแต่ละ level
 ### Unit Testing
 * ทดสอบแต่ละส่วนใน project structure เช่น ทดสอบ router
+* ทดสอบการแสดงผลต่าง ๆ ว่าแสดงผลถูกต้องตามที่ออกแบบไว้หรือไม่
 * ใช้ `Jest` ในการทดสอบ  
 
 ### Component Testing
