@@ -6,6 +6,8 @@ Flow/Feature ที่เลือกมาคือ Flow ค้นหาหล�
 * [**การทดสอบในแต่ละ level**](#การทดสอบในแต่ละ-level)
 * [**Technical**](#Technical)
 
+Project Management Tool ที่ใช้สำหรับการวางแผนและการแตก Tasks
+> https://app.asana.com/0/1202251887975175/list
 ## User Flow
 1. เมื่อผู้ใช้เข้าสู่ flow นี้ จะพบกับหน้า `Master Explore Page` หรือก็คือหน้าสำหรับค้นหาหลักสูตร-ปริญญาโท
 
