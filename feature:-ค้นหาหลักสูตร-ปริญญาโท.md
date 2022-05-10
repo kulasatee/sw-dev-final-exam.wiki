@@ -12,6 +12,7 @@ Project Management Tool ที่ใช้สำหรับการวาง�
 1. เมื่อผู้ใช้เข้าสู่ flow นี้ จะพบกับหน้า `Master Explore Page` หรือก็คือหน้าสำหรับค้นหาหลักสูตร-ปริญญาโท
 
 ## UI Flow
+<div align='center'><img src='https://github.com/kulasatee/sw-dev-final-exam/blob/main/wiki/ui.png' width='100%'></img></div><br>
 
 ### Master Explore Page
 * เมื่อผู้ใช้ เข้ามายังหน้า `Master Explore Page` ทางด้านบนจะพบกับช่องค้นหาต่าง  ๆ เพื่อ filter ค้นหาหลักสูตรที่เปิด ประกอบไปด้วย `ค้นหา` `คณะ` `รอบรับสมัคร` `โครงการ` `หลักสูตรไทย/นานาชาติ` และ `คำค้นหาเพิ่มเติม`
